@@ -11,7 +11,7 @@
   "scripts": {
     "typecheck": "pnpm run typecheck:client",
     "typecheck:client": "cd client && tsgo",
-    "build": "pnpm run build:client",
+    "build": "pnpm run typecheck && pnpm run build:client",
     "build:client": "cd client && vite build"
   },
   "dependencies": {
